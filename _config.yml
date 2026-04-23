@@ -81,8 +81,9 @@ analytics:
 # Site Author
 author:
   name             : "Zehao Wang"
-  avatar           : "profile.png"
+  avatar           : "profile_gpt.png"
   bio              : "Ph.D. cadidate @ Duke University"
+  failure          : "failure"
   location         : "Durham, NC, USA"
   employer         :
   pubmed           : 
