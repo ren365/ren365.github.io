@@ -33,15 +33,19 @@ author_profile: true
 </section>
 
 <section class="zw-topic is-flip zw-reveal" id="edfa-dataset">
-  <div class="zw-topic__media"><img src="/images/research/edfa-challenge.svg" alt="Open EDFA dataset and the three challenge tasks: aging, unseen devices and few-shot transfer"></div>
+  <div class="zw-topic__media"><img src="/images/research/edfa-challenge.svg" alt="Open EDFA dataset and the three OFC 2026 ML Challenge tasks: aging, spectral hole burning and unseen gain and tilt settings"></div>
   <div>
     <span class="zw-topic__num zw-grad-text">02 · Open data</span>
     <h2>Open EDFA dataset &amp; ML challenge</h2>
-    <p>Data-driven amplifier models need data. We released an <strong>open EDFA gain-spectrum dataset</strong> collected on ROADM booster and pre-amplifier EDFAs in the <a href="https://cosmos-lab.org/">PAWR COSMOS testbed</a>, so the community can benchmark ML gain models on real hardware. Building on it, the <strong>ML challenge</strong> targets three open problems that keep models from working in the field:</p>
+    <p>Data-driven amplifier models need data. We released an <strong>open EDFA gain-spectrum dataset</strong> collected on ROADM booster and pre-amplifier EDFAs in the <a href="https://cosmos-lab.org/">PAWR COSMOS testbed</a>, so the community can benchmark ML gain models on real hardware. Building on it, the <strong><a href="https://ofc-ml-challenge.github.io/ofc-ml-challenge/">OFC 2026 ML Challenge</a></strong> asked teams to predict commercial EDFA gain profiles under three conditions that still break today's models:</p>
     <div class="zw-subtasks">
-      <div class="zw-subtask zw-subtask--aging"><b>⏳ Aging</b>The same amplifiers are measured again much later. Can the model stay accurate as the hardware drifts?</div>
-      <div class="zw-subtask zw-subtask--unseen"><b>🔭 Unseen devices</b>Can the model generalize to EDFAs that never appeared in training?</div>
-      <div class="zw-subtask zw-subtask--few"><b>🎯 Few-shot transfer</b>Can the model adapt to a new amplifier from only a handful of measurements?</div>
+      <div class="zw-subtask zw-subtask--aging"><b>⏳ Aging</b>The same EDFAs are measured again 3 years later, with only a few aged samples for training. Can the model track the drift?</div>
+      <div class="zw-subtask zw-subtask--unseen"><b>🕳️ Spectral hole burning</b>Under "goalpost" channel loading, which never appears in training, can the model capture the gain distortion?</div>
+      <div class="zw-subtask zw-subtask--few"><b>🔭 Unseen settings</b>Can the model generalize to gain and tilt settings it was never trained on, such as 20 dB gain or non-zero tilt?</div>
+    </div>
+    <div class="zw-btns" style="margin-top:0.2em">
+      <a class="zw-btn zw-btn--light" href="https://www.kaggle.com/competitions/ofc-2026-ml-challenge"><i class="fab fa-kaggle"></i> Kaggle competition</a>
+      <a class="zw-btn zw-btn--light" href="https://ofc-ml-challenge.github.io/ofc-ml-challenge/"><i class="fas fa-flag-checkered"></i> Challenge website</a>
     </div>
     <ul class="zw-keypapers">
       <li><a href="https://doi.org/10.1364/opticaopen.22661170">Open EDFA gain spectrum dataset and its applications in data-driven EDFA gain modeling</a>, JOCN 2023</li>

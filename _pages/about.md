@@ -51,7 +51,7 @@ I have received several top-scored papers at OFC, a best paper at ECOC'24, and I
 
 <div class="zw-grid zw-reveal">
   <a class="zw-card zw-card--topic" href="/research/#cascaded-learning"><span class="zw-card__icon"><i class="fas fa-project-diagram"></i></span><h4>Cascaded learning</h4><p>Scalable ML models for multi-span power, OSNR, and GSNR prediction.</p></a>
-  <a class="zw-card zw-card--topic" href="/research/#edfa-dataset"><span class="zw-card__icon"><i class="fas fa-database"></i></span><h4>Open EDFA dataset &amp; challenge</h4><p>An open gain-spectrum dataset and an ML competition on aging, unseen devices, and few-shot transfer.</p></a>
+  <a class="zw-card zw-card--topic" href="/research/#edfa-dataset"><span class="zw-card__icon"><i class="fas fa-database"></i></span><h4>Open EDFA dataset &amp; challenge</h4><p>An open gain-spectrum dataset and the OFC 2026 ML Challenge on aging, spectral hole burning, and unseen gain/tilt settings.</p></a>
   <a class="zw-card zw-card--topic" href="/research/#fiber-sensing"><span class="zw-card__icon"><i class="fas fa-broadcast-tower"></i></span><h4>Fiber sensing &amp; field trials</h4><p>DAS coexisting with 400 GbE, quantum links, and geothermal boreholes.</p></a>
   <a class="zw-card zw-card--topic" href="/research/#agentic-ai"><span class="zw-card__icon"><i class="fas fa-robot"></i></span><h4>Agentic AI</h4><p>LLM agents that operate and repair optical systems on their own.</p></a>
 </div>
@@ -72,6 +72,7 @@ I have received several top-scored papers at OFC, a best paper at ECOC'24, and I
   <li class="is-hot"><span class="zw-date">09/2026</span> <em>Agentic AI for Scalable and Robust Optical Systems Control</em> is published in <strong>IEEE Access</strong>.</li>
   <li><span class="zw-date">09/2026</span> Our 3 km geothermal-well field trial of passive DAS for borehole seismic velocity profiling appears at <strong>ECOC'26</strong>.</li>
   <li><span class="zw-date">05/2026</span> Our paper on agentic tools for automated photonic device characterization appears at <strong>CLEO'26</strong>.</li>
+  <li><span class="zw-date">03/2026</span> The <a href="https://ofc-ml-challenge.github.io/ofc-ml-challenge/">OFC 2026 ML Challenge</a> on EDFA gain modeling, built on our COSMOS EDFA dataset, concludes at <strong>OFC'26</strong>. See the <a href="https://www.kaggle.com/competitions/ofc-2026-ml-challenge">Kaggle page</a>.</li>
   <li><span class="zw-date">03/2026</span> One paper accepted at <strong>OFC'26</strong>. I gave an oral talk on coexistence of a quantum link with existing network infrastructure.</li>
   <li><span class="zw-date">03/2025</span> Two papers accepted at <strong>OFC'25</strong>. I gave an oral talk on cascaded learning for optical network modeling.</li>
   <li class="zw-news-more"><span class="zw-date">10/2024</span> Two papers accepted at <strong>ECOC'24</strong>.</li>
