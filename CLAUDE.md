@@ -58,7 +58,7 @@ Each content file uses YAML front matter for metadata (layout, title, date, perm
 - `assets/js/custom.js` - scroll reveal, count-up stats, rotating hero keywords, news toggle, publication filters (first-author / journal / award detection from entry text).
 - `images/research/*.svg` - animated research illustrations.
 - `hide_title: true` in front matter hides the page title in `single.html` (used on the About page).
-- The publication counts on `publications.md` (journal/conference/patent tiles) and the award tiles on `about.md` are hard-coded; update them when adding papers or awards. The owner prefers highlighting international awards (with top-% figures) over citation metrics. Keep minor honors (TA award, travel grants), internships/experience, and the advisor's name off the site. Don't claim an ECOC'24 best paper: no such award exists for this author (checked Dec 2026).
+- The publication counts on `publications.md` (journal/conference/patent tiles) and the award tiles on `about.md` are hard-coded; update them when adding papers or awards. The owner prefers highlighting international awards (with top-% figures) over citation metrics. Keep minor honors (TA award, travel grants), internships/experience, and the advisor's name off the site. Don't claim an ECOC'24 best paper: no such award exists for this author (checked Dec 2026). ECOC'23 Tu.B.5.2 (Mano et al., co-author) is shown as "Best Paper", matching NTT/COSMOS announcements, without a top-% figure.
 - `files/Curriculum_vitae___Zehao_Wang___Academic.pdf` is the source of truth for awards, equal-contribution marks (<sup>∗</sup>), patents, and experience.
 
 ### Content Generation Tools

@@ -32,7 +32,7 @@ redirect_from:
 
 <div class="zw-awards zw-reveal">
   <div class="zw-award-tile"><span class="zw-award-tile__pct">Top 0.5%</span><span class="zw-award-tile__name">Corning Outstanding Student Paper Finalist</span><span class="zw-award-tile__venue">IEEE/Optica OFC 2024</span></div>
-  <div class="zw-award-tile"><span class="zw-award-tile__pct">Top 0.5%</span><span class="zw-award-tile__name">Highest-Scoring Paper</span><span class="zw-award-tile__venue">ECOC 2023</span></div>
+  <div class="zw-award-tile"><span class="zw-award-tile__pct">Best Paper</span><span class="zw-award-tile__name">European Conference on Optical Communication</span><span class="zw-award-tile__venue">ECOC 2023 · co-author</span></div>
   <div class="zw-award-tile"><span class="zw-award-tile__pct">Top 5%</span><span class="zw-award-tile__name">Top-Scored Papers</span><span class="zw-award-tile__venue">IEEE/Optica OFC 2023 &amp; 2024</span></div>
 </div>
 
@@ -58,7 +58,7 @@ My research makes **optical networks intelligent and multi-purpose**. I build ML
 
 <ul class="zw-honors zw-reveal">
   <li><span class="zw-honors__year">2024</span><span><strong>Corning Outstanding Student Paper Finalist</strong>, IEEE/Optica OFC <span class="zw-badge zw-badge--amber">top 0.5%</span> <a href="https://pratt.duke.edu/news/2024-ofc-paper-awards/">Duke Pratt news →</a></span></li>
-  <li><span class="zw-honors__year">2023</span><span><strong>Highest-Scoring Paper</strong>, European Conference on Optical Communication (ECOC) <span class="zw-badge zw-badge--amber">top 0.5%</span></span></li>
+  <li><span class="zw-honors__year">2023</span><span><strong>Best Paper</strong>, European Conference on Optical Communication (ECOC), as co-author</span></li>
   <li><span class="zw-honors__year">2023, 2024</span><span><strong>Top-Scored Paper</strong>, IEEE/Optica OFC <span class="zw-badge zw-badge--amber">top 5%</span></span></li>
 </ul>
 
@@ -75,7 +75,7 @@ My research makes **optical networks intelligent and multi-purpose**. I build ML
   <li class="zw-news-more"><span class="zw-date">09/2024</span> Two co-authored papers presented at <strong>ECOC'24</strong> in Frankfurt, on multi-span power-spectrum modeling and on interference identification in optical spectrum as a service.</li>
   <li class="zw-news-more"><span class="zw-date">03/2024</span> I was named a <a href="https://pratt.duke.edu/news/2024-ofc-paper-awards/">Corning Outstanding Student Paper Finalist</a> at OFC'24. <span class="zw-badge zw-badge--amber">award</span></li>
   <li class="zw-news-more"><span class="zw-date">03/2024</span> Four papers accepted at <strong>OFC'24</strong>, including one oral presentation.</li>
-  <li class="zw-news-more"><span class="zw-date">10/2023</span> Three papers accepted at <strong>ECOC'23</strong>, one selected as the highest-scoring paper. <span class="zw-badge zw-badge--amber">award</span></li>
+  <li class="zw-news-more"><span class="zw-date">10/2023</span> Three papers accepted at <strong>ECOC'23</strong>, one selected as a best paper. <span class="zw-badge zw-badge--amber">award</span></li>
   <li class="zw-news-more"><span class="zw-date">03/2023</span> Two papers accepted at <strong>OFC'23</strong>, one selected as a top-scored paper. <span class="zw-badge zw-badge--amber">award</span></li>
   <li class="zw-news-more"><span class="zw-date">10/2022</span> One paper accepted at <strong>ECOC'22</strong>, with an oral presentation.</li>
 </ul>

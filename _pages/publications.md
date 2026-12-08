@@ -86,7 +86,7 @@ author_profile: true
 
 - **Z. Wang**, Y. -K. Huang, E. Ip, Z. Qi, G. Zussman, D. Kilper, K. Asahi, H. Kageshima, Y. Aono, and T. Chen, “Field trial of coexistence and simultaneous switching of real-time fiber sensing and coherent 400 GbE in a dense urban environment,” IEEE/Optica Journal of Lightwave Technology (**JLT**), vol. 42, no. 4, pp. 1304–1311, 2024. *<r>Invited Paper to the Special Issue on Top-Scored Papers from IEEE/Optica OFC’23</r>*
 
-- T. Mano, T. Ferreira de Lima, Y.-K. Huang, **Z. Wang**, W. Ishida, E. Ip, A. D’Amico, S. Okamoto, T. Inoue, H. Nishizawa, V. Curri, G. Zussman, D. Kilper, T. Chen, T. Wang, K. Asahi, and K. Takasugi, “First field demonstration of automatic WDM optical path provisioning over alien access links for data center exchange,” in Proc. European Conference on Optical Communication (**ECOC’23**), Paper Tu.B.5.2, 2023. *<r>Highest Scored Paper</r>*
+- T. Mano, T. Ferreira de Lima, Y.-K. Huang, **Z. Wang**, W. Ishida, E. Ip, A. D’Amico, S. Okamoto, T. Inoue, H. Nishizawa, V. Curri, G. Zussman, D. Kilper, T. Chen, T. Wang, K. Asahi, and K. Takasugi, “First field demonstration of automatic WDM optical path provisioning over alien access links for data center exchange,” in Proc. European Conference on Optical Communication (**ECOC’23**), Paper Tu.B.5.2, 2023. *<r>Best Paper</r>*
 
 - A. Raj, **Z. Wang**, F. Slyne, T. Chen, D. Kilper, and M. Ruffini, “Self-normalizing neural network, enabling one shot transfer learning for modeling EDFA wavelength dependent gain,” in Proc. European Conference on Optical Communication (**ECOC’23**), Paper Tu.C.5.6, 2023.
 

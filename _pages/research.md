@@ -66,7 +66,7 @@ author_profile: true
       <li><strong>Classical + sensing + radio.</strong> Coexistence of coherent optical traffic, fiber sensing, and analog radio-over-fiber (ARoF) carrying 5G.</li>
       <li><strong>Hybrid quantum-classical.</strong> With the Duke Quantum Center, a campus-wide network where a 1092 nm ion-photon link coexists with 400 GbE and 5G NR ARoF signals.</li>
     </ul>
-    <span class="zw-badge zw-badge--amber">ECOC'23 Highest-scoring · top 0.5%</span> <span class="zw-badge">OFC'26 oral</span>
+    <span class="zw-badge zw-badge--amber">ECOC'23 Best Paper</span> <span class="zw-badge">OFC'26 oral</span>
     <ul class="zw-keypapers">
       <li>First field demonstration of automatic WDM optical path provisioning over alien access links for data center exchange, ECOC'23</li>
       <li><a href="https://doi.org/10.1364/jocn.505729">Fast WDM provisioning with minimal probing: the first field experiments for DC exchanges</a>, JOCN 2024</li>
