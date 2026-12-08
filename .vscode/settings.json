@@ -1,0 +1,6 @@
+{
+  "remote.portsAttributes": {
+    "4000": { "label": "Website preview", "onAutoForward": "openPreview" },
+    "35729": { "label": "LiveReload", "onAutoForward": "silent" }
+  }
+}

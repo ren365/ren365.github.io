@@ -1,2 +1,4 @@
 _site/
 tmpclaude-*
+.jekyll-cache/
+Gemfile.local.lock

@@ -21,11 +21,12 @@ Built with [Jekyll](https://jekyllrb.com/) on the [AcademicPages](https://academ
 ## Run locally
 
 ```bash
-bundle install
-bundle exec jekyll serve --config _config.yml,_config.dev.yml
+./scripts/serve.sh
 ```
 
-Then open <http://localhost:4000>.
+Then open <http://localhost:4000>. The page reloads on its own when you save a file.
+
+In VSCode you can also run **Terminal → Run Task → Preview site**. The preview opens inside VSCode.
 
 ## Publish
 

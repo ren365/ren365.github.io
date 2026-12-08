@@ -12,8 +12,9 @@ This is an academic personal website for Zehao Wang (Ph.D. candidate @ Duke Univ
 # Install Ruby dependencies
 bundle install
 
-# Start local development server with live reload (localhost:4000)
-bundle exec jekyll liveserve
+# Start local preview with live reload (localhost:4000).
+# Uses Gemfile.local (github-pages 212), because this machine has Ruby 2.7 and Gemfile.lock needs Ruby >= 3.2.
+./scripts/serve.sh          # or VSCode task "Preview site"
 
 # Alternative: use dev config (disables analytics, uses localhost URL)
 bundle exec jekyll serve --config _config.yml,_config.dev.yml
