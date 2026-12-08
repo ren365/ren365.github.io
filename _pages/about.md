@@ -38,11 +38,9 @@ redirect_from:
 
 <div class="zw-reveal" markdown="1">
 
-I'm a Ph.D. candidate in the [Department of Electrical and Computer Engineering](https://ece.duke.edu/) at **Duke University**, advised by Prof. Tingjun Chen. Before Duke, I earned my M.S. in Electrical & Computer Engineering from **Carnegie Mellon University** and my B.S. in Information Science from **Zhejiang University**.
+I'm a Ph.D. candidate in the [Department of Electrical and Computer Engineering](https://ece.duke.edu/) at **Duke University**. Before Duke, I earned my M.S. in Electrical & Computer Engineering from **Carnegie Mellon University** and my B.S. in Information Science from **Zhejiang University**.
 
 My research makes **optical networks intelligent and multi-purpose**. I build ML models that predict how signals evolve across multi-span links. I release open datasets and benchmarks for the community, including the first OFC ML Challenge, which I designed and hosted. I also run field trials where classical traffic, fiber sensing, 5G radio-over-fiber, and quantum links share the same fiber. Lately, I have been building agentic AI that operates optical hardware on its own.
-
-Along the way, I have interned at Amazon, Keysight, and NEC Labs America.
 
 </div>
 
@@ -62,40 +60,26 @@ Along the way, I have interned at Amazon, Keysight, and NEC Labs America.
   <li><span class="zw-honors__year">2024</span><span><strong>Corning Outstanding Student Paper Finalist</strong>, IEEE/Optica OFC <span class="zw-badge zw-badge--amber">top 0.5%</span> <a href="https://pratt.duke.edu/news/2024-ofc-paper-awards/">Duke Pratt news →</a></span></li>
   <li><span class="zw-honors__year">2023</span><span><strong>Highest-Scoring Paper</strong>, European Conference on Optical Communication (ECOC) <span class="zw-badge zw-badge--amber">top 0.5%</span></span></li>
   <li><span class="zw-honors__year">2023, 2024</span><span><strong>Top-Scored Paper</strong>, IEEE/Optica OFC <span class="zw-badge zw-badge--amber">top 5%</span></span></li>
-  <li><span class="zw-honors__year">2024</span><span><strong>Outstanding Teaching Assistant Award</strong>, Duke University ECE Graduate Program</span></li>
-  <li><span class="zw-honors__year">2022</span><span><strong>Student Community Grant</strong>, ACM SIGMOBILE</span></li>
 </ul>
 
 <div class="zw-section"><i class="fas fa-bolt"></i> News</div>
 
 <ul class="zw-timeline zw-news zw-reveal" id="zw-news">
   <li class="is-hot"><span class="zw-date">11/2026</span> Our survey <a href="https://arxiv.org/abs/2611.08217"><em>Optical Network Digital Twin: From Digital Coherent Transmission to Intelligent Network Operations</em></a> is on arXiv.</li>
-  <li class="is-hot"><span class="zw-date">09/2026</span> I started as a Network Development Engineer intern at <strong>Amazon</strong> in Cupertino, CA.</li>
-  <li><span class="zw-date">09/2026</span> <em>Agentic AI for Scalable and Robust Optical Systems Control</em> is published in <strong>IEEE Access</strong>.</li>
+  <li class="is-hot"><span class="zw-date">09/2026</span> <em>Agentic AI for Scalable and Robust Optical Systems Control</em> is published in <strong>IEEE Access</strong>.</li>
   <li><span class="zw-date">09/2026</span> Our 3 km geothermal-well field trial of passive DAS for borehole seismic velocity profiling appears at <strong>ECOC'26</strong>.</li>
-  <li><span class="zw-date">06/2026</span> I started as an R&amp;D intern at <strong>Keysight Technologies</strong> in Santa Rosa, CA.</li>
   <li><span class="zw-date">05/2026</span> Our paper on agentic tools for automated photonic device characterization appears at <strong>CLEO'26</strong>.</li>
-  <li class="zw-news-more"><span class="zw-date">03/2026</span> The <a href="https://ofc-ml-challenge.github.io/ofc-ml-challenge/">OFC 2026 ML Challenge</a>, which I designed and hosted on our COSMOS EDFA dataset, concludes at <strong>OFC'26</strong>. See the <a href="https://www.kaggle.com/competitions/ofc-2026-ml-challenge">Kaggle page</a>.</li>
-  <li class="zw-news-more"><span class="zw-date">03/2026</span> One paper accepted at <strong>OFC'26</strong>. I gave an oral talk on coexistence of a quantum link with existing network infrastructure.</li>
+  <li><span class="zw-date">03/2026</span> The <a href="https://ofc-ml-challenge.github.io/ofc-ml-challenge/">OFC 2026 ML Challenge</a>, which I designed and hosted on our COSMOS EDFA dataset, concludes at <strong>OFC'26</strong>. See the <a href="https://www.kaggle.com/competitions/ofc-2026-ml-challenge">Kaggle page</a>.</li>
+  <li><span class="zw-date">03/2026</span> One paper accepted at <strong>OFC'26</strong>. I gave an oral talk on coexistence of a quantum link with existing network infrastructure.</li>
   <li class="zw-news-more"><span class="zw-date">03/2025</span> Two papers accepted at <strong>OFC'25</strong>. I gave an oral talk on cascaded learning for optical network modeling.</li>
-  <li class="zw-news-more"><span class="zw-date">10/2024</span> Two papers accepted at <strong>ECOC'24</strong>.</li>
-  <li class="zw-news-more"><span class="zw-date">05/2024</span> I started my second research internship at <strong>NEC Laboratories America</strong> in Princeton, NJ.</li>
+  <li class="zw-news-more"><span class="zw-date">09/2024</span> Two co-authored papers presented at <strong>ECOC'24</strong> in Frankfurt, on multi-span power-spectrum modeling and on interference identification in optical spectrum as a service.</li>
   <li class="zw-news-more"><span class="zw-date">03/2024</span> I was named a <a href="https://pratt.duke.edu/news/2024-ofc-paper-awards/">Corning Outstanding Student Paper Finalist</a> at OFC'24. <span class="zw-badge zw-badge--amber">award</span></li>
   <li class="zw-news-more"><span class="zw-date">03/2024</span> Four papers accepted at <strong>OFC'24</strong>, including one oral presentation.</li>
   <li class="zw-news-more"><span class="zw-date">10/2023</span> Three papers accepted at <strong>ECOC'23</strong>, one selected as the highest-scoring paper. <span class="zw-badge zw-badge--amber">award</span></li>
-  <li class="zw-news-more"><span class="zw-date">05/2023</span> I started a research internship at <strong>NEC Laboratories America</strong> in Princeton, NJ.</li>
   <li class="zw-news-more"><span class="zw-date">03/2023</span> Two papers accepted at <strong>OFC'23</strong>, one selected as a top-scored paper. <span class="zw-badge zw-badge--amber">award</span></li>
   <li class="zw-news-more"><span class="zw-date">10/2022</span> One paper accepted at <strong>ECOC'22</strong>, with an oral presentation.</li>
 </ul>
 <button class="zw-btn zw-btn--light zw-toggle" data-toggle-news="zw-news">Show all news</button>
-
-<div class="zw-section"><i class="fas fa-briefcase"></i> Experience</div>
-
-<div class="zw-edu zw-reveal">
-  <div class="zw-card"><span class="zw-years">SEP – NOV 2026</span><h4>Network Development Engineer Intern</h4><p>Amazon Data Services · Cupertino, CA</p></div>
-  <div class="zw-card"><span class="zw-years">JUN – AUG 2026</span><h4>R&amp;D Intern</h4><p>Keysight Technologies · Santa Rosa, CA</p></div>
-  <div class="zw-card"><span class="zw-years">SUMMERS 2023 &amp; 2024</span><h4>Research Intern</h4><p>NEC Laboratories America · Princeton, NJ</p></div>
-</div>
 
 <div class="zw-section"><i class="fas fa-graduation-cap"></i> Education</div>
 
