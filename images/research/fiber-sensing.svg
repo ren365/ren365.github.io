@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Fiber sensing field trials: urban DAS, quantum coexistence, geothermal borehole">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1026"/><stop offset=".55" stop-color="#151a3a"/><stop offset=".56" stop-color="#2a1d14"/><stop offset="1" stop-color="#120c08"/></linearGradient>
+<linearGradient id="beam" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+<style>
+.bld{fill:#1d2552;stroke:#334155}
+.win{fill:#fde68a;animation:tw 3s steps(2) infinite}
+.ring{fill:none;stroke:#22d3ee;stroke-width:2;transform-box:fill-box;transform-origin:center;animation:rip 2.4s ease-out infinite}
+.fib{fill:none;stroke:url(#beam);stroke-width:3;stroke-linecap:round}
+.ph{fill:#f0abfc;filter:drop-shadow(0 0 6px #f0abfc)}
+.lbl{font:600 13px Inter,Helvetica,Arial,sans-serif;fill:#cbd5e1}
+.sm{font:500 11px Inter,Helvetica,Arial,sans-serif;fill:#94a3b8}
+.flow{fill:none;stroke:#fff;stroke-width:3;stroke-dasharray:14 700;animation:f 3.5s linear infinite}
+@keyframes tw{50%{opacity:.25}}
+@keyframes rip{from{transform:scale(.2);opacity:1}to{transform:scale(1.6);opacity:0}}
+@keyframes f{from{stroke-dashoffset:714}to{stroke-dashoffset:0}}
+</style>
+</defs>
+<rect width="640" height="360" rx="18" fill="url(#bg)"/>
+<text class="lbl" x="30" y="36">Fiber sensing &amp; coexistence field trials</text>
+<g>
+<rect class="bld" x="40" y="96" width="44" height="102"/><rect class="bld" x="92" y="70" width="52" height="128"/><rect class="bld" x="152" y="120" width="38" height="78"/><rect class="bld" x="198" y="88" width="46" height="110"/>
+<rect class="win" x="50" y="110" width="7" height="7"/><rect class="win" x="66" y="130" width="7" height="7" style="animation-delay:.7s"/><rect class="win" x="104" y="86" width="7" height="7" style="animation-delay:1.2s"/><rect class="win" x="124" y="120" width="7" height="7"/><rect class="win" x="210" y="104" width="7" height="7" style="animation-delay:.4s"/><rect class="win" x="226" y="150" width="7" height="7" style="animation-delay:1.6s"/>
+<path d="M262 198 V120 M262 120 L250 136 M262 120 L274 136 M254 150 H270" stroke="#94a3b8" stroke-width="2" fill="none"/>
+<text class="sm" x="236" y="112">5G</text>
+</g>
+<path class="fib" d="M30 214 H420 Q460 214 460 250 V340"/>
+<path class="flow" d="M30 214 H420 Q460 214 460 250 V340"/>
+<circle class="ring" cx="120" cy="214" r="22"/><circle class="ring" cx="120" cy="214" r="22" style="animation-delay:1.2s"/>
+<circle class="ring" cx="330" cy="214" r="22" style="animation-delay:.6s;stroke:#f472b6"/>
+<g transform="translate(370 92)"><circle r="40" fill="#8b5cf6" opacity=".12"/><circle class="ph" r="6"><animate attributeName="cx" values="-30;30;-30" dur="4s" repeatCount="indefinite"/></circle><text class="sm" x="-44" y="62">1092 nm quantum link</text><text class="sm" x="-44" y="76">+ 400 GbE + 5G</text></g>
+<g transform="translate(460 250)">
+<path d="M-14 0 V96 M14 0 V96" stroke="#57534e" stroke-width="3"/>
+<circle class="ring" cx="0" cy="60" r="18" style="stroke:#fbbf24;animation-duration:3s"/>
+</g>
+<g transform="translate(486 110)"><path d="M0 104 L30 30 L60 104 Z" fill="#334155"/><path d="M30 30 V0" stroke="#94a3b8" stroke-width="2"/><text class="sm" x="-4" y="-8">3 km geothermal well</text></g>
+<text class="sm" x="30" y="250">urban DAS + coherent 400 GbE, NYC</text>
+<text class="sm" x="30" y="330">passive DAS · seismic velocity profiling</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Agentic AI orchestrating an optical network">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1026"/><stop offset="1" stop-color="#2a0f3a"/></linearGradient>
+<radialGradient id="core"><stop offset="0" stop-color="#f0abfc"/><stop offset=".5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+<style>
+.ln{stroke:#475569;stroke-width:2}
+.ctl{stroke:#c084fc;stroke-width:1.6;stroke-dasharray:5 6;animation:d 1.2s linear infinite}
+.nd{fill:#111a3d;stroke:#22d3ee;stroke-width:2}
+.orb{transform-origin:320px 150px;animation:spin 14s linear infinite}
+.lbl{font:600 13px Inter,Helvetica,Arial,sans-serif;fill:#cbd5e1}
+.sm{font:500 11px Inter,Helvetica,Arial,sans-serif;fill:#94a3b8}
+.chip{font:600 11px Inter,Helvetica,Arial,sans-serif;fill:#e9d5ff}
+@keyframes d{to{stroke-dashoffset:-22}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes br{50%{r:40}}
+</style>
+</defs>
+<rect width="640" height="360" rx="18" fill="url(#bg)"/>
+<text class="lbl" x="30" y="36">Agentic AI for optical systems control</text>
+<g class="ln"><line x1="110" y1="280" x2="220" y2="310"/><line x1="220" y1="310" x2="340" y2="290"/><line x1="340" y1="290" x2="450" y2="315"/><line x1="450" y1="315" x2="545" y2="275"/><line x1="220" y1="310" x2="260" y2="250"/><line x1="340" y1="290" x2="400" y2="245"/></g>
+<g class="ctl"><line x1="320" y1="150" x2="110" y2="280"/><line x1="320" y1="150" x2="220" y2="310"/><line x1="320" y1="150" x2="340" y2="290"/><line x1="320" y1="150" x2="450" y2="315"/><line x1="320" y1="150" x2="545" y2="275"/></g>
+<g><circle class="nd" cx="110" cy="280" r="11"/><circle class="nd" cx="220" cy="310" r="11"/><circle class="nd" cx="340" cy="290" r="11"/><circle class="nd" cx="450" cy="315" r="11"/><circle class="nd" cx="545" cy="275" r="11"/><circle class="nd" cx="260" cy="250" r="8"/><circle class="nd" cx="400" cy="245" r="8"/></g>
+<circle cx="320" cy="150" r="34" fill="url(#core)"><animate attributeName="r" values="30;42;30" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="320" cy="150" r="16" fill="#1e1b4b" stroke="#f0abfc" stroke-width="2"/>
+<path d="M312 150 h16 M320 142 v16" stroke="#f0abfc" stroke-width="2"/>
+<g class="orb">
+<g transform="translate(320 64)"><rect x="-44" y="-12" width="88" height="24" rx="12" fill="#3b0764" stroke="#a855f7"/><text class="chip" x="-30" y="4">plan · reason</text></g>
+<g transform="translate(420 160)"><rect x="-40" y="-12" width="80" height="24" rx="12" fill="#3b0764" stroke="#a855f7"/><text class="chip" x="-28" y="4">tool calls</text></g>
+<g transform="translate(220 160)"><rect x="-42" y="-12" width="84" height="24" rx="12" fill="#3b0764" stroke="#a855f7"/><text class="chip" x="-32" y="4">telemetry</text></g>
+</g>
+<text class="sm" x="30" y="345">LLM agents · digital twin tools · closed-loop reconfiguration</text>
+</svg>

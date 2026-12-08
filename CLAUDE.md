@@ -52,6 +52,13 @@ Each content file uses YAML front matter for metadata (layout, title, date, perm
 - `images/` - Site images and profile photos
 - `files/` - Downloadable files (PDFs, documents)
 
+### Custom Theme Layer
+- `_sass/_custom.scss` - site-specific styles (hero, cards, timeline, research topics, publication list), imported last in `assets/css/main.scss`. Classes are prefixed `zw-`.
+- `assets/js/custom.js` - scroll reveal, count-up stats, rotating hero keywords, news toggle, publication filters (first-author / journal / award detection from entry text).
+- `images/research/*.svg` - animated research illustrations.
+- `hide_title: true` in front matter hides the page title in `single.html` (used on the About page).
+- Citation stats (publications/citations/h-index) are hard-coded in `about.md` and `publications.md`; refresh them from Google Scholar when updating publications.
+
 ### Content Generation Tools
 The `markdown_generator/` directory contains Python scripts (`.py`) and Jupyter notebooks (`.ipynb`) to convert TSV data into markdown files:
 - `publications.py` / `publications.ipynb` - Convert `publications.tsv` to markdown files
