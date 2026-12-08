@@ -71,3 +71,17 @@ Development overrides are in `_config.dev.yml` (disables analytics, uses localho
 ## Navigation
 
 Edit `_data/navigation.yml` to modify the main site menu.
+
+## Syncing with the Remote Server (always)
+
+The live site is built by GitHub Pages from the `master` branch of `origin` (https://github.com/ren365/ren365.github.io). Local changes are not visible on the website until they are pushed.
+
+After every completed change to the site (including edits to this CLAUDE.md):
+
+1. Stage only the files you changed (never `.claude/settings.local.json`, `tmpclaude-*`, or other local or secret files).
+2. Commit with a short, descriptive message (not placeholders like "failure").
+3. `git pull --rebase origin master` to pick up remote changes.
+4. `git push origin master`.
+5. Report the commit hash to the user and note that GitHub Pages usually rebuilds within a few minutes.
+
+If a push fails (auth, conflict, rejected), stop and report the error. Don't force-push.
