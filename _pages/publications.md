@@ -6,13 +6,13 @@ author_profile: true
 ---
 
 <div class="zw-stats zw-reveal">
-  <div class="zw-stat"><span class="zw-stat__num" data-count="40" data-suffix="+">40+</span><span class="zw-stat__label">Publications</span></div>
-  <div class="zw-stat"><span class="zw-stat__num" data-count="540" data-suffix="+">540+</span><span class="zw-stat__label">Citations</span></div>
-  <div class="zw-stat"><span class="zw-stat__num" data-count="15">15</span><span class="zw-stat__label">h-index</span></div>
-  <div class="zw-stat"><span class="zw-stat__num" data-count="17">17</span><span class="zw-stat__label">i10-index</span></div>
+  <div class="zw-stat"><span class="zw-stat__num" data-count="13">13</span><span class="zw-stat__label">Journal articles</span></div>
+  <div class="zw-stat"><span class="zw-stat__num" data-count="25">25</span><span class="zw-stat__label">Conference papers</span></div>
+  <div class="zw-stat"><span class="zw-stat__num" data-count="2">2</span><span class="zw-stat__label">U.S. patent applications</span></div>
+  <div class="zw-stat"><span class="zw-stat__num" data-count="3">3</span><span class="zw-stat__label">Award-winning papers</span></div>
 </div>
 
-Citation metrics from [Google Scholar](https://scholar.google.com/citations?user=de1VvNkAAAAJ) (Dec 2026). **Z. Wang** marks my name; a gradient bar marks first-author papers.
+**Z. Wang** marks my name, <sup>∗</sup> marks equal contribution, and a gradient bar marks first-author papers. The full list is also on [Google Scholar](https://scholar.google.com/citations?user=de1VvNkAAAAJ).
 {: .small}
 
 <div class="zw-pubbar">
@@ -31,11 +31,11 @@ Citation metrics from [Google Scholar](https://scholar.google.com/citations?user
 
 - H. Nishizawa, E. Miotto, A. Rosso, T. Tanimura, **Z. Wang**, M. Han, H. Ishihara, A. D’Amico, A. Raj, R. D’Ingillo, T. Sasai, G. Borraccini, T. Mano, R. Ambrosone, B. Shariati, O. González-de-Dios, A. Mayoral López de Lerma, J. Kani, M. Yoshimoto, T. Chen, M. Ruffini, D. Kilper, and V. Curri, “Optical network digital twin: from digital coherent transmission to intelligent network operations,” *arXiv preprint arXiv:2611.08217*, 2026.
 
-- **Z. Wang**, M. Han, W. Cheng, Y.-K. Huang, P. Ji, D. Wu, M. Safari, F. Holtorf, K. AlQubaisi, N. M. Linke, D. Zhuo, Y. Chen, T. Wang, D. Englund, and T. Chen, “Agentic AI for scalable and robust optical systems control,” **IEEE Access**, vol. 14, pp. 146757–146777, 2026.
+- **Z. Wang**<sup>∗</sup>, M. Han<sup>∗</sup>, W. Cheng, Y.-K. Huang, P. Ji, D. Wu, M. Safari, F. Holtorf, K. AlQubaisi, N. M. Linke, D. Zhuo, Y. Chen, T. Wang, D. Englund, and T. Chen, “Agentic AI for scalable and robust optical systems control,” **IEEE Access**, vol. 14, pp. 146757–146777, 2026.
 
-- **Z. Wang**, D. Wu, M. Han, M. A. Zalewski, A. L. Ferrari, Y. Xie, N. M. Linke, and T. Chen, “Coexistence Field Trial of 1092 nm Quantum Link, Coherent 400 GbE, and 5G Services,” in Proc. IEEE/Optica Optical Fiber Communications Conference (**OFC’26**), 2026.
+- **Z. Wang**<sup>∗</sup>, D. Wu<sup>∗</sup>, M. Han, M. A. Zalewski, A. L. Ferrari, Y. Xie, N. M. Linke, and T. Chen, “Coexistence Field Trial of 1092 nm Quantum Link, Coherent 400 GbE, and 5G Services,” in Proc. IEEE/Optica Optical Fiber Communications Conference (**OFC’26**), 2026.
 
-- J. Eppink, P. Malin, A. Mathews, H. Ontiveros, A. Stroujkova, S. Valenzuela, T. Fleure, W. McLain, S. Paschall, C. Sicking, A. Bonneville, T. Chen, and **Z. Wang**, “Extending Permeable Fracture Imaging at Newberry to Depth: Added Receiver-Coverage Area and Seismic Velocity Control,” in *51st Stanford Geothermal Workshop*, 2026.
+- J. Eppink, P. Malin, T. Fleure, F. Horowitz, A. Mathews, B. McLain, H. Ontiveros, C. Sicking, A. Stroujkova, J. Vermilye, S. Valenzuela, T. Chen, **Z. Wang**, and A. Bonneville, “Extending Permeable Fracture Imaging at Newberry to Depth: Added Receiver-Coverage Area and Seismic Velocity Control,” in *51st Stanford Geothermal Workshop*, 2026.
 
 - M. Safari, F. Holtorf, F. Schaefer, S. Mynampati, P. Huembeli, M. Han, **Z. Wang**, K. P. Radican, R. Chaudhary, L. van der Vegt, A. H. Ghadimi, T. Chen, J. Taylor, and D. Englund, “Agentic Tools for Automated Photonic Device Characterization and Measurement,” in Proc. IEEE/Optica Conference on Lasers and Electro-Optics (**CLEO’26**), AM2B.6, 2026.
 
@@ -122,6 +122,8 @@ Citation metrics from [Google Scholar](https://scholar.google.com/citations?user
 
 ## Patents
 
-- Y.-K. Huang and **Z. Wang**, “Transfer learning for cascaded EDFA models error accumulations in a multi-span system,” US Patent Application 18/901,798, 2025.
+- G. Borraccini, A. D’Amico, Y.-K. Huang, and **Z. Wang**, “Multi-span OSNR and GSNR prediction using cascaded learning,” U.S. Patent Application No. US20260074785A1, 2026.
+
+- Y.-K. Huang and **Z. Wang**, “Transfer learning for cascaded EDFA models error accumulations in a multi-span system,” U.S. Patent Application No. US20250131283A1, 2025.
 
 </div>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="One fiber carrying 400 GbE, 5G radio-over-fiber, fiber sensing and a 1092 nm quantum link between two sites">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1026"/><stop offset="1" stop-color="#0c2b33"/></linearGradient>
+<style>
+.lane{fill:none;stroke-width:3;stroke-linecap:round}
+.pk{fill:none;stroke-width:4;stroke-linecap:round;stroke-dasharray:16 64;animation:mv 2.2s linear infinite}
+.site{fill:#111a3d;stroke:#334155;stroke-width:1.5}
+.lbl{font:600 13px Inter,Helvetica,Arial,sans-serif;fill:#cbd5e1}
+.sm{font:600 11px Inter,Helvetica,Arial,sans-serif}
+.mut{font:500 11px Inter,Helvetica,Arial,sans-serif;fill:#94a3b8}
+.led{animation:bl 1.6s steps(2) infinite}
+.ph{fill:#f0abfc;filter:drop-shadow(0 0 6px #f0abfc)}
+@keyframes mv{to{stroke-dashoffset:-80}}
+@keyframes bl{50%{opacity:.3}}
+</style>
+</defs>
+<rect width="640" height="360" rx="18" fill="url(#bg)"/>
+<text class="lbl" x="30" y="36">Multi-service optical network · one fiber, many services</text>
+<g>
+<rect class="site" x="30" y="90" width="90" height="190" rx="10"/>
+<rect class="site" x="520" y="90" width="90" height="190" rx="10"/>
+<g fill="#22d3ee" class="led"><rect x="44" y="108" width="62" height="6" rx="3"/><rect x="44" y="122" width="62" height="6" rx="3" style="animation-delay:.4s"/><rect x="534" y="108" width="62" height="6" rx="3" style="animation-delay:.8s"/><rect x="534" y="122" width="62" height="6" rx="3"/></g>
+<text class="mut" x="48" y="300">Site A</text><text class="mut" x="540" y="300">Site B</text>
+</g>
+<path d="M120 185 C 200 120, 440 120, 520 185 C 440 250, 200 250, 120 185 Z" fill="#22d3ee" opacity=".05"/>
+<g>
+<path class="lane" stroke="#22d3ee" d="M120 150 H520"/><path class="pk" stroke="#a5f3fc" d="M120 150 H520"/>
+<path class="lane" stroke="#34d399" d="M120 175 H520"/><path class="pk" stroke="#bbf7d0" d="M120 175 H520" style="animation-duration:3s;stroke-dasharray:8 30"/>
+<path class="lane" stroke="#f59e0b" d="M120 200 H520"/><path class="lane" stroke="#fde68a" stroke-width="2" d="M120 200 Q140 190 160 200 T200 200 T240 200 T280 200 T320 200 T360 200 T400 200 T440 200 T480 200 T520 200" opacity=".8"><animate attributeName="stroke-dashoffset" from="0" to="-80" dur="2s" repeatCount="indefinite"/></path>
+<path class="lane" stroke="#a78bfa" stroke-dasharray="2 8" d="M120 225 H520"/>
+<circle class="ph" r="5" cy="225"><animate attributeName="cx" values="120;520" dur="3.4s" repeatCount="indefinite"/></circle>
+</g>
+<g transform="translate(150 62)">
+<rect width="100" height="22" rx="11" fill="#083344" stroke="#22d3ee"/><text class="sm" x="14" y="15" fill="#a5f3fc">400 GbE</text>
+<rect x="112" width="118" height="22" rx="11" fill="#052e16" stroke="#34d399"/><text class="sm" x="126" y="15" fill="#bbf7d0">5G NR ARoF</text>
+<rect x="242" width="100" height="22" rx="11" fill="#451a03" stroke="#f59e0b"/><text class="sm" x="256" y="15" fill="#fde68a">Sensing</text>
+</g>
+<g transform="translate(220 266)"><rect width="200" height="22" rx="11" fill="#2e1065" stroke="#a78bfa"/><text class="sm" x="16" y="15" fill="#e9d5ff">1092 nm quantum link</text></g>
+<text class="mut" x="30" y="340">DC exchange · fast WDM provisioning · quantum-classical coexistence</text>
+</svg>
