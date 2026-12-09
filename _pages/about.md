@@ -30,12 +30,6 @@ redirect_from:
   </div>
 </section>
 
-<div class="zw-awards zw-reveal">
-  <div class="zw-award-tile"><span class="zw-award-tile__pct">Top 0.5%</span><span class="zw-award-tile__name">Corning Outstanding Student Paper Finalist</span><span class="zw-award-tile__venue">IEEE/Optica OFC 2024</span></div>
-  <div class="zw-award-tile"><span class="zw-award-tile__pct">Best Paper</span><span class="zw-award-tile__name">European Conference on Optical Communication</span><span class="zw-award-tile__venue">ECOC 2023 · co-author</span></div>
-  <div class="zw-award-tile"><span class="zw-award-tile__pct">Top 5%</span><span class="zw-award-tile__name">Top-Scored Papers</span><span class="zw-award-tile__venue">IEEE/Optica OFC 2023 &amp; 2024</span></div>
-</div>
-
 <div class="zw-reveal" markdown="1">
 
 I'm a Ph.D. candidate in the [Department of Electrical and Computer Engineering](https://ece.duke.edu/) at **Duke University**. Before Duke, I earned my M.S. in Electrical & Computer Engineering from **Carnegie Mellon University** and my B.S. in Information Science from **Zhejiang University**.
